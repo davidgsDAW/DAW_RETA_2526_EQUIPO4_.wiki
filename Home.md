@@ -1,2 +1,2 @@
-## Esta es la wiki del EQUIPO4.
+# Esta es la wiki del EQUIPO4.
 ***
