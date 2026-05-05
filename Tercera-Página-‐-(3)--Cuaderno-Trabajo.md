@@ -14,3 +14,20 @@ Acordar y planificar las distribuciones individuales de cada uno para un mejor u
 Ninguna
 💬 Aspectos que mejorar y otras observaciones
 Ninguna
+
+Sesión – 05/05/2026
+
+👥 Asistencia a la jornada de trabajo
+Hoy hemos asistido todos los miembros del grupo, salvo las perdonas que no deben venir por convalidacion
+⚠️ Problemas e incidencias
+Ningun problema o incidencia hoy
+✅ Solución de problemas e incidencias
+No ha habido ningun problema
+🔨 Lo que hicimos hoy
+David y Alejandro se han encargado de la inciación del diagrama E/R y del diagrama de clases, Mario se encargó de la plantilla de la guía de despliege, posteriormente junto a Juan Camilo se encargaron de configurar y ajustar la primera máquina virtual y Juan Camilo se encargo de documentar el github y el cuaderno de trabajo
+📋 Lo que vamos a hacer en la próxima sesión
+Vamos a ponernos a configurar e intentar terminar la 1 maquina virtual, acabar el diagrama de clases e inciiiar la web
+⏳ Tareas retrasadas y finalizadas
+No ha habido ninguna tarea retrasada
+💬 Aspectos que mejorar y otras observaciones
+Deberiamos mejorar lo de la reunion del equipo que la hicimos tarde
