@@ -12,3 +12,15 @@ Portavoz: Juan Camilo Vallejo Reyes
 Desarrollador/a de BD: Mario Zamanillo Tera
 
 Desarrollador/a de la Aplicación: Ángel González Cortavitarte
+
+### Roles del Equipo4: 04/05/26 - 07/05/26
+
+Coordinador: Juan Camilo Vallejo Reyes
+
+Secretario: Mario Zamanillo Tera
+
+Portavoz: Ángel González Cortavitarte
+
+Desarrollador/a de BD: David Gómez Santiago
+
+Desarrollador/a de la Aplicación: Alejandro Fraile Muñoz
