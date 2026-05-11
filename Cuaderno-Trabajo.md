@@ -49,7 +49,7 @@ Diagrama e/r , diagrama de clases.
 💬 Aspectos que mejorar y otras observaciones
 Intentar potenciar los diagramas y la pestaña de inicio de java.
 
-Sesión –"08/05/2026"
+Sesión – 08/05/2026
 
 👥 Asistencia a la jornada de trabajo
 Todos, las dos ultimas horas han faltado Juan Camilo(Justificado) , y Mario Zamanillo( No Justificado).
