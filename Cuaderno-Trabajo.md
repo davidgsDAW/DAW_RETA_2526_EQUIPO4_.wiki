@@ -1,0 +1,67 @@
+Sesión – 04/05/2026
+
+👥 Asistencia a la jornada de trabajo
+Hemos asistidos todos, menos Juan Camilo.
+⚠️ Problemas e incidencias
+No ha habido ninguna incidencia.
+✅ Solución de problemas e incidencias
+Ninguna
+🔨 Lo que hicimos hoy
+Hemos creado el repositorio del Git , creado el cuaderno de trabajo diario y rellenado el contrato de trabajo , que hemos subido a su respectiva carpeta del Teams.
+📋 Lo que vamos a hacer en la próxima sesión
+Acordar y planificar las distribuciones individuales de cada uno para un mejor uso de los IDE.
+⏳ Tareas retrasadas y finalizadas
+Ninguna
+💬 Aspectos que mejorar y otras observaciones
+Ninguna
+
+Sesión – 05/05/2026
+
+👥 Asistencia a la jornada de trabajo
+Hoy hemos asistido todos los miembros del grupo, salvo las personas que no deben venir por convalidación.
+⚠️ Problemas e incidencias
+Ningún problema o incidencia hoy.
+✅ Solución de problemas e incidencias
+No ha habido ningún problema.
+🔨 Lo que hicimos hoy
+David y Alejandro se han encargado de la iniciación del diagrama E/R y del diagrama de clases, Mario se encargó de la plantilla de la guía de despliegue, posteriormente junto a Juan Camilo se encargaron de configurar y ajustar la primera máquina virtual y Juan Camilo se encargó de documentar el GitHub y el cuaderno de trabajo.
+📋 Lo que vamos a hacer en la próxima sesión
+Vamos a ponernos a configurar e intentar terminar la 1 maquina virtual, acabar el diagrama de clases e iniciar la web.
+⏳ Tareas retrasadas y finalizadas
+No ha habido ninguna tarea retrasada.
+💬 Aspectos que mejorar y otras observaciones
+Deberíamos mejorar lo de la reunión del equipo que la hicimos tarde.
+
+Sesión – 07/05/2026
+
+👥 Asistencia a la jornada de trabajo
+Falta Mario Zamanillo
+⚠️ Problemas e incidencias
+Ninguna
+✅ Solución de problemas e incidencias
+Ninguna
+🔨 Lo que hicimos hoy
+Mejorado e implementado entidades en el E/R y acabar de diseñar el diagrama de clases, finalización de la maquina virtual de datos y comienzo de la de servicios.
+📋 Lo que vamos a hacer en la próxima sesión
+Intentar seguir con las maquinas virtuales, iniciar el script de la base de datos e iniciar la aplicación de java.
+⏳ Tareas retrasadas y finalizadas
+Diagrama e/r , diagrama de clases.
+💬 Aspectos que mejorar y otras observaciones
+Intentar potenciar los diagramas y la pestaña de inicio de java.
+
+Sesión –"08/05/2026"
+
+👥 Asistencia a la jornada de trabajo
+Todos, las dos ultimas horas han faltado Juan Camilo(Justificado) , y Mario Zamanillo( No Justificado).
+⚠️ Problemas e incidencias
+Hay algún conflicto en la rama MAIN del GitHub .
+✅ Solución de problemas e incidencias
+Hemos solucionado el conflicto , traspasando una carpeta y sus respectivos archivos.
+🔨 Lo que hicimos hoy
+Hemos actualizado e implementado nuevas entidades en el diagrama entidad/relación y su respectivo modelo relacional así como la creación de un script SQL que sirva como plantilla para la base de datos definitiva, hemos creado las dos maquinas virtuales al completo y desarrollado el mapa profesional del equipo y del taller informático.
+📋 Lo que vamos a hacer en la próxima sesión
+Intentar proseguir con el código java e implementar el LOGIN en java SWING para nuestro proyecto.
+⏳ Tareas retrasadas y finalizadas
+Retrasadas ninguna, finalizadas el diagrama entidad / relación , el modelo relacional y las maquinas virtuales así como el mapa profesional .
+💬 Aspectos que mejorar y otras observaciones
+La comunicación de todos los integrantes del equipo sin excepción así como el avance de la creación de la página web.
