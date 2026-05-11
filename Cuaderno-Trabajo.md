@@ -65,3 +65,20 @@ Intentar proseguir con el código java e implementar el LOGIN en java SWING para
 Retrasadas ninguna, finalizadas el diagrama entidad / relación , el modelo relacional y las maquinas virtuales así como el mapa profesional .
 💬 Aspectos que mejorar y otras observaciones
 La comunicación de todos los integrantes del equipo sin excepción así como el avance de la creación de la página web.
+
+Sesión – 11/05/2026
+
+👥 Asistencia a la jornada de trabajo
+Hemos asistido todos excepto Mario Zamanillo
+⚠️ Problemas e incidencias
+Ninguno
+✅ Solución de problemas e incidencias
+
+🔨 Lo que hicimos hoy
+Alejandro y David han acabado todo lo de bases de datos y empezando la app java, Juan Camilo ha conseguido terminar ambas maquinas virtuales y Ángel ha comenzado a estructurar la página web
+📋 Lo que vamos a hacer en la próxima sesión
+Seguir con la web, la app java y terminar la guía de despliege
+⏳ Tareas retrasadas y finalizadas
+Ninguna
+💬 Aspectos que mejorar y otras observaciones
+Todo bien
