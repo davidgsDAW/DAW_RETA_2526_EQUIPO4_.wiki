@@ -88,9 +88,9 @@ Sesión – 12/05/2026"
 👥 Asistencia a la jornada de trabajo
 Asistencia de todo el grupo. Ángel no tenia clase hoy (convalidadas), David las dos ultimas no esta (justificadas) y Mario las 2 ultimas tampoco estaba (sin justificar).
 ⚠️ Problemas e incidencias
-Ninguna.
+Hemos tenido problemas en la ejecución del main de java y en la maquina virtual.
 ✅ Solución de problemas e incidencias
-Ninguna.
+Se ha cambiado la línea de código que daba error y en la maquina virtual ya esta como fija.
 🔨 Lo que hicimos hoy
 Empezamos el diagrama de casos de usos, seguimos con el desarrollo de java, Juan Camilo a completado el despliegue de las maquinas virtuales, finalización de la guía de despliegue y Mario esta con el Perfil Profesional.
 📋 Lo que vamos a hacer en la próxima sesión
