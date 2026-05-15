@@ -133,3 +133,20 @@ continuar con lo trabajado hoy y empezar la tarea 3 del modulo IPE1
 Ninguna
 💬 Aspectos que mejorar y otras observaciones
 Asistir algo mas ha clase todos los integrantes del equipo
+
+Sesión – 15/05/2026"
+
+👥 Asistencia a la jornada de trabajo
+todos menos David Y Mario.
+⚠️ Problemas e incidencias
+La conexión de la base de datos con java.
+✅ Solución de problemas e incidencias
+Modificación del código.
+🔨 Lo que hicimos hoy
+Seguir con el desarrollo de java swing, el manual de usuario de la app java y la tarea 3 de IPE1.
+📋 Lo que vamos a hacer en la próxima sesión
+Seguir con el desarrollo de java swing, la página web y el manual de usuario.
+⏳ Tareas retrasadas y finalizadas
+Niguna
+💬 Aspectos que mejorar y otras observaciones
+La asistencia.
