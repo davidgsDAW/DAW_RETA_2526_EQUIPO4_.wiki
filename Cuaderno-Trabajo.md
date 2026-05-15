@@ -99,3 +99,37 @@ Seguir con el desarrollo de java, entregar el diagrama de casos de uso definitiv
 Ninguna
 💬 Aspectos que mejorar y otras observaciones
 Ninguno.
+
+Sesión – 13/05/2026
+
+👥 Asistencia a la jornada de trabajo
+Todos menos Mario Zamanillo
+⚠️ Problemas e incidencias
+Faltas de ideas para el diseño de java swing.
+✅ Solución de problemas e incidencias
+Buscar ejemplos que nos ayuden en el diseño de java swing.
+🔨 Lo que hicimos hoy
+Despliegue de la mv2, subida de ovas a teams, casi finalización de la guía de despliegue y subida de web de prueba a la mv2, seguir desarrollando el diseño de java swing y la entrega de diagrama de casos de uso.
+📋 Lo que vamos a hacer en la próxima sesión
+Seguir con el diseño de java swing y la aplicación java.
+⏳ Tareas retrasadas y finalizadas
+Ninguna Tarea retrasada.
+💬 Aspectos que mejorar y otras observaciones
+La asistencia de los componentes del grupo.
+
+Sesión – 14/05/2026"
+
+👥 Asistencia a la jornada de trabajo
+No se ha presentado a la sesión de hoy Mario Zamanillo
+⚠️ Problemas e incidencias
+Hemos estado esperando 1 hora la actualización de las maquinas virtuales
+✅ Solución de problemas e incidencias
+Ninguna
+🔨 Lo que hicimos hoy
+Hemos avanzado drásticamente en el código del java swing y hemos probado el servidor web y los clientes ssh/sftp y creado el manual de usuarios.
+📋 Lo que vamos a hacer en la próxima sesión
+continuar con lo trabajado hoy y empezar la tarea 3 del modulo IPE1
+⏳ Tareas retrasadas y finalizadas
+Ninguna
+💬 Aspectos que mejorar y otras observaciones
+Asistir algo mas ha clase todos los integrantes del equipo
