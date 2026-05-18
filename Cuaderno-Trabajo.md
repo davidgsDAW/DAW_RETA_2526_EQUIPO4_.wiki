@@ -1,4 +1,4 @@
-Sesión – 04/05/2026
+* Sesión – 04/05/2026
 
 👥 Asistencia a la jornada de trabajo
 Hemos asistidos todos, menos Juan Camilo.
@@ -31,6 +31,23 @@ Vamos a ponernos a configurar e intentar terminar la 1 maquina virtual, acabar e
 No ha habido ninguna tarea retrasada.
 💬 Aspectos que mejorar y otras observaciones
 Deberíamos mejorar lo de la reunión del equipo que la hicimos tarde.
+
+Sesión – 06/05/2026"
+
+👥 Asistencia a la jornada de trabajo
+Faltaron Juan Camilo y Mario Zamanillo.
+⚠️ Problemas e incidencias
+No se pudo proseguir en las tareas de sistemas.
+✅ Solución de problemas e incidencias
+Ninguna.
+🔨 Lo que hicimos hoy
+Completamos la entrega de bases de datos y actualizamos la información correspondiente del Readme.
+📋 Lo que vamos a hacer en la próxima sesión
+Completas las tareas de sistemas informáticos y completar el diagrama de clases.
+⏳ Tareas retrasadas y finalizadas
+Ninguna tarea retrasada y finalizada las de bases de datos.
+💬 Aspectos que mejorar y otras observaciones
+No dejar tareas pendientes.
 
 Sesión – 07/05/2026
 
