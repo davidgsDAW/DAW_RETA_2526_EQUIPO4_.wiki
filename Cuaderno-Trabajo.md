@@ -169,3 +169,20 @@ Sesión – 15/05/2026
 * Niguna
 * 💬 Aspectos que mejorar y otras observaciones
 * La asistencia.
+
+Sesión – 18/05/2026"
+
+* 👥 Asistencia a la jornada de trabajo
+* Faltan Ángel y Mario.
+* ⚠️ Problemas e incidencias
+* Ninguna, solo la asistencia a clase de los integrantes del equipo
+* ✅ Solución de problemas e incidencias
+* Ninguna
+* 🔨 Lo que hicimos hoy
+* Hemos implementado mejoras en el java swing así como el enlazado del mismo con la base de datos para la recogida de información, actualización de la * guía de despliegue y el manual de usuario y creación del archivo LICENSE que contiene la licencia, los términos y las condiciones del uso del apache 2.0.
+* 📋 Lo que vamos a hacer en la próxima sesión
+* Seguir implementando mejoras en el swing , empezar con la actividad de IPE correspondiente y la presentación de la página web al profesor de lenguaje de marcas para su posible corroboración y aprobación.
+* ⏳ Tareas retrasadas y finalizadas
+* la página web .
+* 💬 Aspectos que mejorar y otras observaciones
+* La asistencia a clase, así como el trabajo e implementación de algunas tareas.
