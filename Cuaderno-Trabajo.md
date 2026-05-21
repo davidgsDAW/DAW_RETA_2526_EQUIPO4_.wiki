@@ -186,3 +186,21 @@ Sesión – 18/05/2026"
 * la página web .
 * 💬 Aspectos que mejorar y otras observaciones
 * La asistencia a clase, así como el trabajo e implementación de algunas tareas.
+
+Sesión – "19/05/2026"
+
+* 👥 Asistencia a la jornada de trabajo
+* Todos menos Mario y Ángel(que no tiene clase-> justificado)
+* ⚠️ Problemas e incidencias
+* Un integrante del grupo no puede continuar con su contribución al equipo por circunstancias personales.
+* ✅ Solución de problemas e incidencias
+* Ninguna
+* 🔨 Lo que hicimos hoy
+* Documentación de la clase administrador de java, documentar los distintos diagramas(de casos de uso y de clases) y poniendo todo a punto para poder conectar la página web con la maquina virtual y la base de datos.
+* 📋 Lo que vamos a hacer en la próxima sesión
+* intentar acabar la respectiva documentación tanto de java como de los diagramas .
+* ⏳ Tareas retrasadas y finalizadas
+* No hay página web. por lo que no podemos conectarla ni con la base de datos ni con la máquina virtual.
+* 💬 Aspectos que mejorar y otras observaciones
+* Intentar entregar una página web decente a los profesores para poder hacer lo máximo posible en la presentación
+
