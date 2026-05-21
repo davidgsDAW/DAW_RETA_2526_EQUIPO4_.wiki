@@ -204,3 +204,37 @@ Sesión – "19/05/2026"
 * 💬 Aspectos que mejorar y otras observaciones
 * Intentar entregar una página web decente a los profesores para poder hacer lo máximo posible en la presentación
 
+* Sesión – 20/05/2026"
+
+* 👥 Asistencia a la jornada de trabajo
+* Todos, ángel llego tarde.
+* ⚠️ Problemas e incidencias
+* La página web
+* ✅ Solución de problemas e incidencias
+* ninguna
+* 🔨 Lo que hicimos hoy
+* Mejorar las clases java e implementar mejoras, documentacion de java y diagramas
+* 📋 Lo que vamos a hacer en la próxima sesión
+* acabar la clase ProfesorFrame y manual de usuario
+* ⏳ Tareas retrasadas y finalizadas
+* la web
+* 💬 Aspectos que mejorar y otras observaciones
+* entregar las cosas a tiempo
+
+* Sesión – "21/05/2026"
+
+* 👥 Asistencia a la jornada de trabajo
+
+* todos menos zamanillo
+* ⚠️ Problemas e incidencias
+* la página web no esta lista a 24 horas de la presentación, por lo que no podemos enlazar la pagina ni con la base ni con la maquina virtual.
+* ✅ Solución de problemas e incidencias
+* ninguna
+* 🔨 Lo que hicimos hoy
+* Implementado mejoras en la clase de profesor y actualizar el manual de usuario con lo de java.
+* 📋 Lo que vamos a hacer en la próxima sesión
+* presentar
+* ⏳ Tareas retrasadas y finalizadas
+* la web
+* 💬 Aspectos que mejorar y otras observaciones
+* tener las cosas a tiempo para cuando se necesitan
